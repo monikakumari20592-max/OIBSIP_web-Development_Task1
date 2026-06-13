@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monika's Dream World</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Fonts: Fraunces for display, Outfit for body -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,700;1,300;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =========================================
+       NAVBAR
+  ========================================= -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">✦ Monika</a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home"         class="nav-link">Home</a></li>
+      <li><a href="#about"        class="nav-link">About</a></li>
+      <li><a href="#features"     class="nav-link">Features</a></li>
+      <li><a href="#gallery"      class="nav-link">Gallery</a></li>
+      <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      <li><a href="#contact"      class="nav-link">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- =========================================
+       HERO
+  ========================================= -->
+  <section class="hero" id="home">
+
+    <!-- soft background shapes -->
+    <div class="hero-bg">
+      <div class="hb-blob hb1"></div>
+      <div class="hb-blob hb2"></div>
+      <div class="hb-blob hb3"></div>
+    </div>
+
+    <div class="hero-body">
+      <p class="hero-eyebrow">✨ Welcome to my little universe</p>
+      <h1 class="hero-heading">
+        Monika's<br />
+        <em>Dream World</em>
+      </h1>
+      <p class="hero-sub">
+        Where creativity flows freely, code comes alive,<br />
+        and every corner feels like it was made with love.
+      </p>
+      <div class="hero-ctas">
+        <a href="#about"   class="btn btn-fill">Explore Now</a>
+        <a href="#contact" class="btn btn-line">Say Hello 💌</a>
+      </div>
+    </div>
+
+    <!-- floating decorative chips -->
+    <div class="hero-chips">
+      <div class="chip chip1"><span>🎀</span> Fashion</div>
+      <div class="chip chip2"><span>💻</span> Coding</div>
+      <div class="chip chip3"><span>🌸</span> Dreams</div>
+      <div class="chip chip4"><span>✨</span> Vibes</div>
+    </div>
+
+    <!-- scroll nudge -->
+    <a href="#about" class="scroll-nudge">
+      <span>scroll</span>
+      <div class="nudge-arrow"></div>
+    </a>
+
+  </section>
+
+  <!-- =========================================
+       ABOUT
+  ========================================= -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <div class="about-grid">
+
+        <!-- left: visual -->
+        <div class="about-visual" data-anim="fade-right">
+          <div class="av-blob">
+          <img src="images/profile.jpg" alt="Monika's Profile Picture">
+          </div>
+          <div class="av-ring av-r1"></div>
+          <div class="av-ring av-r2"></div>
+          <div class="av-pill">💖 Creative Soul</div>
+        </div>
+
+        <!-- right: text -->
+        <div class="about-text" data-anim="fade-left">
+          <span class="sec-label">About Me</span>
+          <h2 class="sec-title">
+            Hi, I'm <em>Monika</em> —<br />
+            a dreamer who creates.
+          </h2>
+          <p>
+            I live at the intersection of creativity and logic. By day I write
+            clean code and design beautiful things; by night I sketch ideas and
+            chase aesthetics that make me feel something.
+          </p>
+          <p>
+            Fashion, coding, art, inspiration — I pull from everything around
+            me. Every project I touch, including this very landing page, carries
+            a little piece of who I am.
+          </p>
+          <div class="about-tags">
+            <span>✦ UI Design</span>
+            <span>✦ Web Dev</span>
+            <span>✦ Fashion</span>
+            <span>✦ Creativity</span>
+            <span>✦ Inspiration</span>
+          </div>
+          <a href="#features" class="btn btn-fill" style="margin-top:2rem;">See What I Do</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       FEATURES
+  ========================================= -->
+  <section class="features section" id="features">
+    <div class="container">
+
+      <div class="sec-header center" data-anim="fade-up">
+        <span class="sec-label">What I Bring</span>
+        <h2 class="sec-title">Things I love <em>doing</em></h2>
+      </div>
+
+      <div class="feat-grid">
+
+        <div class="feat-card" data-anim="fade-up" style="--d:0s">
+          <div class="feat-icon-wrap">
+            <span class="feat-icon">🎨</span>
+          </div>
+          <h3>Creative Design</h3>
+          <p>
+            Turning blank screens into something you actually want to look at.
+            I care about every gradient, every curve, every tiny detail that
+            makes an interface feel alive.
+          </p>
+          <div class="feat-shine"></div>
+        </div>
+
+        <div class="feat-card card-featured" data-anim="fade-up" style="--d:0.12s">
+          <div class="card-star">⭐ Core Skill</div>
+          <div class="feat-icon-wrap">
+            <span class="feat-icon">💻</span>
+          </div>
+          <h3>Clean Code</h3>
+          <p>
+            HTML, CSS and JavaScript written from scratch — readable, structured
+            and purposeful. From my Temperature Converter to this landing page,
+            every semicolon is intentional.
+          </p>
+          <div class="feat-shine"></div>
+        </div>
+
+        <div class="feat-card" data-anim="fade-up" style="--d:0.24s">
+          <div class="feat-icon-wrap">
+            <span class="feat-icon">💡</span>
+          </div>
+          <h3>Big Ideas</h3>
+          <p>
+            I collect ideas like others collect stickers. Mood boards, late-night
+            voice notes, random sketches — good ideas deserve great execution
+            and I take both seriously.
+          </p>
+          <div class="feat-shine"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       GALLERY
+  ========================================= -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+
+      <div class="sec-header" data-anim="fade-up">
+        <span class="sec-label">Gallery</span>
+        <h2 class="sec-title">A peek into my <em>world</em></h2>
+      </div>
+
+      <div class="gal-grid">
+
+        <div class="gal-item gi-tall" data-anim="fade-up" style="--d:0s">
+          <div class="gi-inner gi1">
+            <span class="gi-emoji">🌸</span>
+            <p>Monika's Landing Page</p>
+          </div>
+        </div>
+
+        <div class="gal-item" data-anim="fade-up" style="--d:0.08s">
+          <div class="gi-inner gi2">
+            <span class="gi-emoji">🌡️</span>
+            <p>Temperature Converter</p>
+          </div>
+        </div>
+
+        <div class="gal-item" data-anim="fade-up" style="--d:0.16s">
+          <div class="gi-inner gi3">
+            <span class="gi-emoji">💅</span>
+            <p>Fashion Moodboard</p>
+          </div>
+        </div>
+
+        <div class="gal-item gi-wide" data-anim="fade-up" style="--d:0.24s">
+          <div class="gi-inner gi4">
+            <span class="gi-emoji">🦋</span>
+            <p>UI Experiments</p>
+          </div>
+        </div>
+
+        <div class="gal-item" data-anim="fade-up" style="--d:0.32s">
+          <div class="gi-inner gi5">
+            <span class="gi-emoji">✨</span>
+            <p>Dream Aesthetic</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       TESTIMONIALS
+  ========================================= -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+
+      <div class="sec-header center" data-anim="fade-up">
+        <span class="sec-label">Kind Words</span>
+        <h2 class="sec-title">What people <em>say</em></h2>
+      </div>
+
+      <div class="testi-grid">
+
+        <!-- about Monika's landing page -->
+        <div class="testi-card" data-anim="fade-up" style="--d:0s">
+          <div class="testi-quote">
+            "Monika's landing page stands out instantly — the design feels
+            genuinely handcrafted. The color choices, the animations, the
+            layout flow — it's clear she put real thought into every detail."
+          </div>
+          <div class="testi-foot">
+            <div class="testi-avatar">🌸</div>
+            <div>
+              <strong>Monika's Landing Page</strong>
+              <span>Personal Project</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- about Temperature Converter -->
+        <div class="testi-card testi-highlight" data-anim="fade-up" style="--d:0.12s">
+          <div class="testi-quote">
+            "The Temperature Converter Monika built is clean, instant and
+            genuinely enjoyable to use. It's the kind of focused tool that
+            shows how much she cares about user experience — no clutter,
+            just clarity."
+          </div>
+          <div class="testi-foot">
+            <div class="testi-avatar">🌡️</div>
+            <div>
+              <strong>Temperature Converter Tool</strong>
+              <span>Built by Monika</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- about Monika's portfolio / overall work -->
+        <div class="testi-card" data-anim="fade-up" style="--d:0.24s">
+          <div class="testi-quote">
+            "What makes Monika's work special is that it always feels personal.
+            Her portfolio, her tools, her designs — they all carry her
+            voice. Nothing looks copy-pasted or generic."
+          </div>
+          <div class="testi-foot">
+            <div class="testi-avatar">💼</div>
+            <div>
+              <strong>Monika's Portfolio</strong>
+              <span>Personal Project</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       CONTACT
+  ========================================= -->
+  <section class="contact section" id="contact">
+    <div class="container">
+
+      <div class="sec-header" data-anim="fade-up">
+        <span class="sec-label">Get In Touch</span>
+        <h2 class="sec-title">Let's create something <em>beautiful</em></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- info -->
+        <div class="contact-info" data-anim="fade-right">
+          <p class="contact-intro">
+            I'm always open to new ideas, collaborations or just a friendly
+            conversation. Drop me a message — I reply to every single one.
+          </p>
+          <div class="cinfo-list">
+            <a href="mailto:monikakum7061@gmail.com" class="cinfo-item">
+              <span class="ci-ico">📧</span>
+              <div>
+                <strong>Email</strong>
+                <span>monikakum7061@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/monikakumari20592-max" target="_blank" class="cinfo-item">
+              <span class="ci-ico">🐙</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>monikakumari20592-max</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/monika-kumari-a94704411" target="_blank" class="cinfo-item">
+              <span class="ci-ico">💼</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>Monika Kumari</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- form -->
+        <div class="contact-form-wrap" data-anim="fade-left">
+          <div class="glass-form">
+            <div class="fg">
+              <label>Your Name</label>
+              <input type="text" id="fname" placeholder="e.g. Priya Sharma" />
+            </div>
+            <div class="fg">
+              <label>Email</label>
+              <input type="email" id="femail" placeholder="you@example.com" />
+            </div>
+            <div class="fg">
+              <label>Message</label>
+              <textarea id="fmsg" rows="4" placeholder="What's on your mind?"></textarea>
+            </div>
+            <button class="btn btn-fill fw" id="sendBtn" onclick="handleForm()">
+              Send Message 💌
+            </button>
+            <p class="form-success" id="formOk">
+              Thanks! I'll get back to you soon 🌸
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================
+       FOOTER
+  ========================================= -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">✦ Monika's Dream World</p>
+      <p class="footer-line">
+        Built with 💖 by Monika — every line written by hand, not a template.
+      </p>
+      <div class="footer-links">
+        <a href="mailto:monikakum7061@gmail.com">Email</a>
+        <a href="https://github.com/monikakumari20592-max" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/monika-kumari-a94704411" target="_blank">LinkedIn</a>
+      </div>
+      <p class="footer-copy">© 2025 Monika Kumari. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
